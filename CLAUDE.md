@@ -1,4 +1,4 @@
-<!-- regra-joao-autonomia v1 -->
+<!-- regra-joao-autonomia v2 -->
 # Regras do João (valem pra qualquer sessão neste repo, no Mac ou na nuvem)
 
 Responder em português. Direto, frase curta, sem travessão.
@@ -17,11 +17,12 @@ bloqueio pro João, tente todo caminho: conector MCP, `gh`, CLI, outra sessão.
 
 Chega em UMA mensagem, com o que já foi feito e o único clique que falta.
 
-## Banco e deploy rodam no Mac
-Migration, SQL em produção e deploy (Supabase, Netlify) rodam em sessão LOCAL no Mac do João,
-que tem os conectores ligados. Se você está na nuvem e chegou nesse ponto: faça commit, dê push
-pro GitHub, pare ali e escreva no resumo final "pronto pra rodar no Mac: <o que falta>".
-Uma sessão local no Mac termina o trabalho com os conectores que ele já aprovou.
+## Vale pra qualquer tarefa, qualquer ferramenta
+Site, app, banco, deploy, ClickUp, Stripe, e-mail, planilha, design, automação: a regra é a mesma.
+Se a sessão tem a ferramenta, faz até o fim. Se não tem (conector, CLI, login, arquivo que só
+existe no Mac), faz tudo o que dá, faz commit e push pro GitHub, para ali e escreve no resumo
+final "pronto pra rodar no Mac: <o que falta>". A sessão local no Mac do João tem os conectores
+ligados e termina o trabalho. O João só entra nas travas duras acima.
 
 ## Antes de acabar a sessão na nuvem
 Todo arquivo que só existe aqui (código, SQL, zip) vai pro GitHub. A máquina da nuvem é apagada.
