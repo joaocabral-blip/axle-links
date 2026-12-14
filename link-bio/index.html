@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>João Cabral</title>
+<meta name="description" content="Founder da Axle Marketing Group. Empresário aqui nos EUA? Vamos conversar.">
+<meta property="og:title" content="João Cabral">
+<meta property="og:description" content="Founder · Axle Marketing Group">
+<meta property="og:image" content="https://link.axlemarketinggroup.com/avatar.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#000;color:#fff}
+  body{font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:#000}
+  .bg video{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);pointer-events:none}
+  .bg video::-webkit-media-controls,.bg video::-webkit-media-controls-panel,.bg video::-webkit-media-controls-play-button,.bg video::-webkit-media-controls-start-playback-button,.bg video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none;opacity:0}
+  .veil{position:fixed;inset:0;z-index:1;pointer-events:none;
+    background:radial-gradient(ellipse 70% 55% at 50% 45%,rgba(0,0,0,.35) 0%,rgba(0,0,0,.72) 60%,rgba(0,0,0,.92) 100%)}
+  main{position:relative;z-index:2;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 24px}
+  .col{width:100%;max-width:340px;perspective:900px;display:flex;flex-direction:column;align-items:stretch}
+  .card{position:relative;overflow:hidden;border-radius:22px;padding:24px;
+    background:rgba(12,12,12,.55);border:1px solid rgba(255,255,255,.14);
+    -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+    box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);
+    transform-style:preserve-3d;animation:tilt 6s ease-in-out infinite alternate;will-change:transform}
+  @keyframes tilt{from{transform:rotateY(-10deg) rotateX(4deg)}to{transform:rotateY(10deg) rotateX(-4deg)}}
+  .shine{position:absolute;top:-50%;left:-60%;width:40%;height:200%;pointer-events:none;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.10),transparent);
+    transform:rotate(18deg);animation:shine 5s ease-in-out infinite}
+  @keyframes shine{0%{left:-60%}55%,100%{left:130%}}
+  .avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;filter:grayscale(1);
+    border:2px solid rgba(255,255,255,.18);box-shadow:0 0 0 4px rgba(255,255,255,.04)}
+  .name{margin-top:18px;display:flex;align-items:center;gap:7px;font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em}
+  .name svg{width:17px;height:17px;flex:none}
+  .role{margin-top:4px;font-size:13px;color:rgba(255,255,255,.55)}
+  .meta{margin-top:26px;display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:.18em;color:rgba(255,255,255,.45);font-weight:500}
+  .bio{margin:30px 0 18px;text-align:center;font-size:14px;color:rgba(255,255,255,.72)}
+  .btn{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 22px;border-radius:16px;
+    text-decoration:none;font-weight:600;font-size:16px;transition:transform .15s ease,background .2s ease}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:16px;height:16px;flex:none}
+  .primary{background:#fff;color:#000}
+  .primary svg{animation:nudge 1.6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+  .secondary{margin-top:12px;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  @media (hover:hover){.primary:hover{background:#e9e9e9}.secondary:hover{background:rgba(255,255,255,.12)}}
+  .sec{margin-top:12px}
+  .sec h2{font-size:10.5px;letter-spacing:.18em;color:rgba(255,255,255,.45);font-weight:500;margin-bottom:12px;text-align:center}
+  .mat{display:flex;align-items:center;gap:14px;width:100%;margin-top:10px;padding:14px 16px;border-radius:16px;text-align:left;cursor:pointer;font:inherit;color:#fff;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s ease,background .2s ease}
+  .mat:active{transform:scale(.98)}
+  .mat .ic{flex:none;width:38px;height:38px;border-radius:10px;background:#fff;color:#000;display:grid;place-items:center}
+  .mat .ic svg{width:18px;height:18px}
+  .mat b{display:block;font-weight:600;font-size:15px;line-height:1.25}
+  .mat small{display:block;margin-top:3px;font-size:12px;color:rgba(255,255,255,.55)}
+  .tag{flex:none;margin-left:auto;font-size:10px;font-weight:600;letter-spacing:.12em;padding:4px 8px;border-radius:99px;border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.8)}
+  @media (hover:hover){.mat:hover{background:rgba(255,255,255,.12)}}
+  dialog{margin:auto auto 0;width:100%;max-width:420px;border:0;padding:0;background:transparent;color:#fff}
+  dialog::backdrop{background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+  .sheet{background:#0d0d0d;border:1px solid rgba(255,255,255,.14);border-bottom:0;border-radius:22px 22px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));max-height:92svh;overflow:auto}
+  @media (min-width:520px){dialog{margin:auto}.sheet{border-radius:22px;border-bottom:1px solid rgba(255,255,255,.14)}}
+  .sheet .top{display:flex;justify-content:space-between;align-items:center}
+  .sheet h3{font-family:"Inter Tight",Inter,sans-serif;font-size:20px;letter-spacing:-.02em}
+  .x{background:none;border:0;color:rgba(255,255,255,.6);font-size:26px;line-height:1;cursor:pointer;padding:4px 8px}
+  .sub{margin-top:6px;font-size:13px;color:rgba(255,255,255,.6)}
+  fieldset{border:0;margin-top:18px}
+  legend,label.l{display:block;font-size:12px;color:rgba(255,255,255,.6);margin-bottom:6px;margin-top:14px}
+  legend{margin-top:0}
+  .chk{display:flex;align-items:center;gap:10px;padding:10px 12px;margin-top:7px;border-radius:12px;border:1px solid rgba(255,255,255,.16);font-size:14px;cursor:pointer}
+  .chk input{width:18px;height:18px;accent-color:#fff;flex:none}
+  .in,select.in{width:100%;height:48px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:16px;outline:none}
+  .in:focus{border-color:#fff}
+  select.in option{color:#000}
+  .tel{display:flex;gap:8px}.tel select{width:104px;flex:none}
+  .go{margin-top:20px;width:100%;border:0;cursor:pointer;justify-content:center}
+  .go[disabled]{opacity:.6}
+  .err{margin-top:10px;font-size:13px;color:#ff8a8a;min-height:18px}
+  .fine{margin-top:10px;font-size:11px;color:rgba(255,255,255,.4);text-align:center}
+  .ok{text-align:center;padding:24px 4px 8px}
+  .ok .big{font-size:40px}
+  .ok h3{margin-top:10px}
+  [hidden]{display:none!important}
+  .follow{margin-top:18px;padding:16px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
+  .follow p{font-size:14px;color:rgba(255,255,255,.8)}
+  .follow p b{color:#fff}
+  .follow .btn{margin-top:12px;height:50px;font-size:15px;justify-content:center;width:100%}
+  .already{display:block;margin:10px auto 0;background:none;border:0;color:rgba(255,255,255,.55);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+  .step{font-size:10.5px;letter-spacing:.18em;color:rgba(255,255,255,.45);font-weight:500;margin-bottom:8px}
+  .q{font-size:15px;font-weight:600;margin-bottom:4px}
+  .pick{display:block;width:100%;text-align:left;margin-top:10px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);color:#fff;font:inherit;cursor:pointer}
+  .pick b{display:block;font-size:15px}.pick small{display:block;margin-top:3px;font-size:12px;color:rgba(255,255,255,.55)}
+  .pick:active{transform:scale(.98)}
+  .pick.on{background:#fff;color:#000;border-color:#fff}.pick.on small{color:rgba(0,0,0,.6)}
+  footer{margin-top:56px;text-align:center;font-size:12px;color:rgba(255,255,255,.35);letter-spacing:.02em}
+  @media (prefers-reduced-motion:reduce){.card,.shine,.primary svg{animation:none}}
+</style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <video autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" poster="/poster.jpg" tabindex="-1">
+      <source src="/dolar.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="veil" aria-hidden="true"></div>
+
+  <main>
+    <div class="col">
+      <section class="card">
+        <span class="shine" aria-hidden="true"></span>
+        <img class="avatar" src="/avatar.jpg" alt="João Cabral" width="64" height="64">
+        <h1 class="name">João Cabral
+          <svg viewBox="0 0 24 24" aria-label="Verificado"><path fill="#fff" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="M8 12.3l2.6 2.6L16.2 9.3" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </h1>
+        <p class="role">Founder · Axle Marketing Group</p>
+        <div class="meta"><span>12 ANOS DE EUA</span><span>EST. 2020</span></div>
+      </section>
+
+      <p class="bio">Empresário aqui nos EUA? Vamos conversar.</p>
+
+      <a class="btn primary" href="https://form.typeform.com/to/P9U7XIbU#origem=bio">
+        Aplique para trabalhar conosco
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn secondary" href="https://axlemarketinggroup.com/pt?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=eujoao">
+        Conheça nossa empresa
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <section class="sec" id="gratis" aria-labelledby="gt">
+        <h2 id="gt" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Materiais grátis</h2>
+        <button class="mat" type="button" id="abrir"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Materiais grátis</b><small>16 guias: Google, Ads, reviews, vendas e mais</small></span><span class="tag">GRÁTIS</span></button>
+      </section>
+
+      <footer>Axle Marketing Group</footer>
+    </div>
+  </main>
+
+  <dialog id="dlg" aria-labelledby="dt">
+    <div class="sheet">
+      <form id="f" novalidate>
+        <div class="top"><h3 id="dt">Receba no seu WhatsApp</h3><button class="x" type="button" id="close" aria-label="Fechar">&times;</button></div>
+        <p class="sub">Preencha e o material chega no seu WhatsApp em 1 minuto.</p>
+        <div id="after">
+        <div id="rest">
+        <fieldset><legend>Quais materiais você quer? Marque quantos quiser.</legend><label class="chk"><input type="checkbox" name="materiais" value="google"> Como colocar sua empresa no Google Maps</label><label class="chk"><input type="checkbox" name="materiais" value="reviews"> 20 reviews no Google em 90 dias</label><label class="chk"><input type="checkbox" name="materiais" value="lsa"> Como rodar Google LSA (Local Services)</label><label class="chk"><input type="checkbox" name="materiais" value="googleads"> Como rodar Google Ads sem queimar dinheiro</label><label class="chk"><input type="checkbox" name="materiais" value="meta"> Como abrir sua conta de anúncio no Meta</label><label class="chk"><input type="checkbox" name="materiais" value="criativo"> Seu 1º anúncio com IA</label><label class="chk"><input type="checkbox" name="materiais" value="site"> Seu site com IA em 1 tarde</label><label class="chk"><input type="checkbox" name="materiais" value="posts"> Carrossel e post com IA, sem cara de IA</label><label class="chk"><input type="checkbox" name="materiais" value="logo"> Logo sem cara de IA</label><label class="chk"><input type="checkbox" name="materiais" value="atendimento"> Script de atendimento: do lead ao horário marcado</label><label class="chk"><input type="checkbox" name="materiais" value="vendas"> Script de vendas pra fechar na 1ª conversa</label><label class="chk"><input type="checkbox" name="materiais" value="proposta"> A proposta que fecha cliente</label><label class="chk"><input type="checkbox" name="materiais" value="indicacao"> Programa de indicação</label><label class="chk"><input type="checkbox" name="materiais" value="reativacao"> Como reativar clientes antigos</label><label class="chk"><input type="checkbox" name="materiais" value="llc"> Como abrir sua LLC e EIN</label><label class="chk"><input type="checkbox" name="materiais" value="limpeza"> Guia de clientes pra limpeza nos EUA</label></fieldset>
+        <label class="l" for="nome">Nome</label><input class="in" id="nome" name="nome" autocomplete="name" required>
+        <label class="l" for="email">Email</label><input class="in" id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+        <label class="l" for="setor">Setor</label>
+        <select class="in" id="setor" name="setor" required>
+          <option value="">Escolha</option>
+          <option>Limpeza</option>
+          <option>Construção e reforma</option>
+          <option>Outro serviço pra casa</option>
+          <option>Outro tipo de negócio</option>
+          <option>Ainda não tenho empresa</option>
+        </select>
+        <label class="l" for="tel">WhatsApp</label>
+        <div class="tel">
+          <select class="in" id="ddi" name="ddi" aria-label="País"><option value="1">🇺🇸 +1</option><option value="55">🇧🇷 +55</option></select>
+          <input class="in" id="tel" name="telefone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(617) 555-1234" required>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn primary go" type="submit" id="go">Quero receber</button>
+        <p class="fine">Você recebe uma mensagem do número da Axle Marketing Group.</p></div></div>
+      </form>
+      <div class="ok" id="ok" hidden>
+        <div class="big">✅</div>
+        <h3>Enviado!</h3>
+        <p class="sub">Confere seu WhatsApp. O material chega em até 1 minuto.</p>
+        <button class="btn secondary go" type="button" id="close2">Fechar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  (function(){
+    var HOOK="https://axle.app.n8n.cloud/webhook/bio-materiais";
+    var d=document.getElementById("dlg"),f=document.getElementById("f"),ok=document.getElementById("ok"),err=document.getElementById("err"),go=document.getElementById("go");
+    function open(){f.hidden=false;ok.hidden=true;err.textContent="";
+      f.querySelectorAll('input[name=materiais]').forEach(function(c){c.checked=false});
+      if(d.showModal)d.showModal();else d.setAttribute("open","")}
+    function close(){if(d.close)d.close();else d.removeAttribute("open")}
+    document.getElementById("abrir").addEventListener("click",open);
+    if(location.hash==="#gratis")setTimeout(open,400);
+    document.getElementById("close").onclick=close;document.getElementById("close2").onclick=close;
+    d.addEventListener("click",function(e){if(e.target===d)close()});
+    f.addEventListener("submit",function(e){
+      e.preventDefault();err.textContent="";
+      var ms=[].map.call(f.querySelectorAll('input[name=materiais]:checked'),function(c){return c.value});
+      var nome=f.nome.value.trim(),email=f.email.value.trim(),setor=f.setor.value,ddi=f.ddi.value,tel=f.telefone.value.replace(/\D/g,"");
+      if(ddi==="1"&&tel.length===11&&tel[0]==="1")tel=tel.slice(1);
+      if(ddi==="55"&&tel.indexOf("55")===0&&tel.length>=12)tel=tel.slice(2);
+      if(!ms.length)return err.textContent="Escolha pelo menos 1 material.";
+      if(nome.length<2)return err.textContent="Coloque seu nome.";
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return err.textContent="Confere seu email.";
+      if(!setor)return err.textContent="Escolha seu setor.";
+      if((ddi==="1"&&tel.length!==10)||(ddi==="55"&&(tel.length<10||tel.length>11)))return err.textContent="Confere seu WhatsApp com DDD.";
+      var p=new URLSearchParams({nome:nome,email:email,setor:setor,telefone:ddi+tel,materiais:ms.join(","),origem:"bio",pagina:location.href});
+      go.disabled=true;go.textContent="Enviando...";
+      fetch(HOOK,{method:"POST",mode:"no-cors",body:p,keepalive:true}).then(function(){f.hidden=true;ok.hidden=false})
+        .catch(function(){err.textContent="Não enviou. Tenta de novo."})
+        .then(function(){go.disabled=false;go.textContent="Quero receber"});
+    });
+  })();
+  </script>
+
+</body>
+</html>
